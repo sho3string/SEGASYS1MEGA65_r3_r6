@@ -18,7 +18,7 @@ on-screen-menu.
 How to install Wonderboy on your MEGA65
 ---------------------------------------
 
-Download from here - [Download link #1](https://github.com/sho3string/SEGASYS1MEGA65/releases/download/v0.5.0/WonderboyMEGA65_r3_r6.zip)
+Download from here - [Download link #1]([https://github.com/sho3string/SEGASYS1MEGA65/releases/download/v0.5.0/WonderboyMEGA65_r3_r6.zip](https://github.com/sho3string/SEGASYS1MEGA65_r3_r6/releases))
 
 See [this site](https://sy2002.github.io/m65cores/) to understand how to install and run the core on your MEGA65.  
 
